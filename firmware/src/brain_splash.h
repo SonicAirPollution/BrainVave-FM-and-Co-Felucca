@@ -110,7 +110,7 @@ static void draw_brainvave_splash(void)
     cv_line(20,1,108,1,RGB(30,75,76));
     cv_line(132,1,220,1,RGB(93,56,52));
     cv_rect(115,0,10,2,BS_BLUE);
-    bs_center(8,&AF_S,"V1.3  /  AMBIENT EDITION",BS_DIM);
+    bs_center(8,&AF_S,"V1.5  /  AMBIENT EDITION",BS_DIM);
     cv_rrect(20,27,200,53,4,BS_PANEL,BS_BG);
     cv_text_in(20,29,200,&AF_S,"SPECIAL THX TO",BS_DIM,BS_PANEL);
     cv_text_in(20,42,200,&AF_M,"Felucca",BS_C,BS_PANEL);

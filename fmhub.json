@@ -1,7 +1,7 @@
 {
   "displayname": "BrainVave FM & Co. - Felucca",
   "author": "SonicAirPollution",
-  "what": "The first BrainVave FM & Co. integration: Felucca four-track synthesis, stereo beat oscillators, ocean noise, physical rain and wind, 29 automation lanes, harmonic pull and animated brainwave graphics. Evaluation release: return via stock V15 before switching firmware.",
+  "what": "Beta: Felucca four-track synthesis meets BrainVave stereo beat oscillators, ocean noise, physical rain and wind, 29 automation lanes, harmonic pull and animated graphics. First BrainVave FM & Co. integration. Read the README before switching firmware.",
   "kinds": [
     "synth"
   ],

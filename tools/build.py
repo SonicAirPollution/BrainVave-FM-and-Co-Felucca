@@ -49,8 +49,8 @@ SDK_SHA256 = {
     "cfg/eq_cfg_hw.bin": "41167491bffed4651750719c973d2758adeb9021a5670d02d6a53c85ed80ea7d",
 }
 
-PRODUCT = "FM-1_944"                # package identity; release builds are FM-1_9XY
-VERSION = "BrainVave FM 1.3"                      # FELUCCA_VERSION for release builds (default: firmware/src/felucca.c)
+PRODUCT = "FM-1_63800105"                # package identity; release builds are FM-1_9XY
+VERSION = "BrainVave FM 1.5"                      # FELUCCA_VERSION for release builds (default: firmware/src/felucca.c)
 # FELUCCA_CPU2 (firmware/src/felucca.c), unset or 1, the default (1.6.1): the second core is built in, its entry and
 # stacks (firmware/bsp/chip/fm1_cpu1.S) linked and its waiting loop (.c1_text) checked; MENU > SYSTEM > 2ND CORE starts it
 # (OFF by default: one core, as 1.6). FELUCCA_CPU2=0: none of it is built (1.6's one-core code and RAM)
@@ -212,6 +212,10 @@ def build_app():
     v = os.environ.get("FELUCCA_USB_LAYOUT")   # firmware/src/usb.c: how the USB composite presents itself (#67), 0..3
     if v in ("0", "1", "2", "3"):
         flags.append(f"-DFELUCCA_USB_LAYOUT={v}")
+    # Honest module-specific USB product name, including the FM-1 model. Keep the existing VID/PID and updater protocol.
+    flags.extend(['-DFELUCCA_USB_PRODUCT="BrainVave Co FM-1"', '-DFELUCCA_USB_MANUFACTURER="SonicAirPollution"'])
+    if os.environ.get("FELUCCA_CDC_DEFAULT") not in ("0", "1"):
+        flags.append("-DFELUCCA_CDC_DEFAULT=0")
     flags.append(f'-DFELUCCA_ID="{PRODUCT}"')
     if VERSION:
         flags.append(f'-DFELUCCA_VERSION="{VERSION}"')

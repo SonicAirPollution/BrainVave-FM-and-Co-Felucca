@@ -1,7 +1,7 @@
 /* SPDX-License-Identifier: MPL-2.0 */
 #pragma once
 #include "plat.h"
-#define APP_NAME "BrainVave FM 1.3"
+#define APP_NAME "BrainVave FM 1.5"
 #define APP_BLOCK 256u
 #define APP_SPLASH_RGB RGB(64,231,194)
 enum {OBJ_TAKE,OBJ_PANEL,OBJ_LANES,OBJ_SYNTH_SEQ,OBJ_ENGINE_LFO,OBJ_NOBJ};
