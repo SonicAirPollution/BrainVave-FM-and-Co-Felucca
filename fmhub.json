@@ -1,7 +1,7 @@
 {
   "displayname": "BrainVave FM & Co. - Felucca",
   "author": "SonicAirPollution",
-  "what": "The first BrainVave FM & Co. host integration: Felucca four-track synthesis complemented by stereo beat oscillators, ocean noise, physical rain and wind, 29 automation lanes, harmonic interaction and animated brainwave graphics.",
+  "what": "The first BrainVave FM & Co. integration: Felucca four-track synthesis, stereo beat oscillators, ocean noise, physical rain and wind, 29 automation lanes, harmonic pull and animated brainwave graphics. Evaluation release: return via stock V15 before switching firmware.",
   "kinds": [
     "synth"
   ],
@@ -10,5 +10,6 @@
   ],
   "image": "docs/card.png",
   "color": "#40E7C2",
-  "sounds": "licensed: Felucca original sound bank and ambient derivatives (GPL-3.0-only); Hügelton Sample Pack and Versilian Studios VSCO-2 CE / VCSL (CC0 1.0); new sounds synthesized in code"
+  "sounds": "licensed: Felucca original sound bank and ambient derivatives (GPL-3.0-only); Hügelton Sample Pack and Versilian Studios VSCO-2 CE / VCSL (CC0 1.0); new sounds synthesized in code",
+  "cheat": "https://github.com/SonicAirPollution/BrainVave-FM-and-Co-Felucca/blob/main/RESONANCE.md"
 }

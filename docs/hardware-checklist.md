@@ -9,7 +9,7 @@ Candidate: FM-1_944, 612216 bytes. SHA-256: 008a92f760a2348999304fc39760adbc82e0
 - [ ] From running BrainVave, install another compatible firmware through normal USB update (not only a manual recovery boot).
 - [ ] On a backed-up test device, perform the Hub's controlled updater interruption/reconnect check using its documented procedure and verify recovery. Do not interrupt the everyday installation.
 - [ ] Verify on original Puya and newer UC25HQ80 flash revisions if available; clearly state any untested revision.
-- [ ] Document results, including exact package hash, hardware revision, date and installer. Verify ID uniqueness at the Hub before publishing.
+- [ ] Document remaining results, including exact package hash, hardware revision, date and installer. Recheck ID uniqueness immediately before Hub submission.
 - [ ] Owner approves public credit, repository visibility, release and Hub submission, including the sound-source declarations.
 See [Hub submission requirements](https://thefirmwarehub.com/submit/) and [knowledge base](https://thefirmwarehub.com/kb/). Do not mark the checklist passed based on simulations. Do not claim a verified build badge until GitHub actually attests the same file.
 
