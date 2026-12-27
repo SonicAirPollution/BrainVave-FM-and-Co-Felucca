@@ -37,6 +37,8 @@ Keep MASTER low, back up your FM-1, and use stereo headphones to hear separated 
 
 See the complete [user guide](RESONANCE.md), [ambient preset catalogue](Ambient-bank.csv), and [celestial reference catalogue](celestial-catalog.csv).
 
+> **Important: switching away from BrainVave FM & Co. 1.3.** A real-device test on 27 December 2026 found that the Shrub installer did not recognize the FM-1 while this Felucca integration was running. If switching to another firmware, first back up the FM-1 and return to official M-VAVE V15 using a compatible flasher and the [Firmware Hub rescue guide](https://thefirmwarehub.com/tools/rescue/). Confirm stock V15 boots and is recognized before installing the next custom firmware. Do not retry failed flash writes or force an unrecognized device. This is the recommended workaround; direct cross-firmware updating is not certified, and the V15 recovery route still requires explicit confirmation on the tested unit.
+
 ## Installation and recovery
 The release candidate is named BrainVave-FM-1.3.fwsc; identity FM-1_944. Check the SHA-256 in the release assets and back up your current firmware and projects before installing. Use a known compatible FM-1 flasher with a USB data cable and adequate power. Do not interrupt a normal flash. Start from official V15 or the known-compatible firmware path and follow the [Firmware Hub rescue information](https://thefirmwarehub.com/kb/) if a device fails to update. With BrainVave, the original recovery pathway (OCT−/OCT+ held 5 seconds) is retained; if normal startup fails, consult the official recovery procedures. On newer flash revisions the source accepts both known JEDEC IDs for settings, but testing on both hardware revisions remains to be done.
 

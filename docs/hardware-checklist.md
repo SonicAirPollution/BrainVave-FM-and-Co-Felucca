@@ -14,3 +14,6 @@ Candidate: FM-1_944, 612216 bytes. SHA-256: 008a92f760a2348999304fc39760adbc82e0
 See [Hub submission requirements](https://thefirmwarehub.com/submit/) and [knowledge base](https://thefirmwarehub.com/kb/). Do not mark the checklist passed based on simulations. Do not claim a verified build badge until GitHub actually attests the same file.
 
 Developer reported the exact latest flashed 1.3 working on 27 December 2026. No claims are made for persistence, install from both required paths, normal outbound update or interruption recovery.
+
+## Outbound update observation (27 December 2026)
+**Direct Shrub installer recognition failed** while running BrainVave FM & Co. 1.3. The developer recommends reverting to stock V15 before installing other firmware. This is an observed compatibility issue, not a passed outbound update test. Do not submit to the Hub as qualified. Follow https://thefirmwarehub.com/tools/rescue/ with a verified backup and confirm V15 recognition first.

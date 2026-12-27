@@ -7,3 +7,5 @@
 
 ## Physical test update — 27 December 2026
 The developer confirmed that the latest flashed 1.3 works perfectly on an FM-1. Save/power-off persistence was not confirmed; the developer reported no save implementation in the tested workflow. Normal outbound USB update, install from official V15 and controlled recovery remain unconfirmed. This is a public pre-release, not yet qualified for the Firmware Hub.
+
+- Physical outbound update observation: Shrub installer did not recognize the FM-1 running the integration. Return to stock V15 before switching other firmware; route not independently verified. Hub direct-update gate remains open.
