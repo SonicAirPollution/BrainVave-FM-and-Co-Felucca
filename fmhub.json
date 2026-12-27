@@ -11,5 +11,6 @@
   "image": "docs/card.png",
   "color": "#40E7C2",
   "sounds": "licensed: Felucca original sound bank and ambient derivatives (GPL-3.0-only); Hügelton Sample Pack and Versilian Studios VSCO-2 CE / VCSL (CC0 1.0); new sounds synthesized in code",
-  "cheat": "https://github.com/SonicAirPollution/BrainVave-FM-and-Co-Felucca/blob/main/RESONANCE.md"
+  "cheat": "https://github.com/SonicAirPollution/BrainVave-FM-and-Co-Felucca/blob/main/RESONANCE.md",
+  "verify": "hub-f18c2067"
 }
