@@ -1,4 +1,4 @@
-# Physical release checklist — NOT YET CERTIFIED
+# Physical release checklist — partial hardware confirmation, NOT YET CERTIFIED
 This is the release gate for the exact candidate, not an instruction to deliberately interrupt a normal user installation. Back up flash and projects using a trusted flasher; use a spare/test FM-1 and adequate battery power for development recovery tests. Keep MASTER low.
 Candidate: FM-1_944, 612216 bytes. SHA-256: 008a92f760a2348999304fc39760adbc82e00ebdb7da3764059ee085c9c34396.
 - [ ] Install the exact candidate from official M-VAVE V15 and boot into BrainVave, stopped.
@@ -12,3 +12,5 @@ Candidate: FM-1_944, 612216 bytes. SHA-256: 008a92f760a2348999304fc39760adbc82e0
 - [ ] Document results, including exact package hash, hardware revision, date and installer. Verify ID uniqueness at the Hub before publishing.
 - [ ] Owner approves public credit, repository visibility, release and Hub submission, including the sound-source declarations.
 See [Hub submission requirements](https://thefirmwarehub.com/submit/) and [knowledge base](https://thefirmwarehub.com/kb/). Do not mark the checklist passed based on simulations. Do not claim a verified build badge until GitHub actually attests the same file.
+
+Developer reported the exact latest flashed 1.3 working on 27 December 2026. No claims are made for persistence, install from both required paths, normal outbound update or interruption recovery.

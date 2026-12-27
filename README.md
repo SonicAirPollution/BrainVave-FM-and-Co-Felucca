@@ -1,13 +1,13 @@
-# BrainVave FM & Co.
+# BrainVave FM & Co. — Felucca
 **Resonance Series 01 • An ambient sound-design instrument for the M-VAVE FM-1**
 
 ![BrainVave 1.3 startup animation, rendered from the firmware](docs/startup.gif)
 
-BrainVave FM is a modular soundscape and stereo binaural beat engine designed to complement existing M-VAVE FM-1 firmwares. It adds evolving ambient textures, harmonic interaction and extensive parameter automation, while allowing each host's native musical engine to retain its identity.
+[BrainVave FM](https://github.com/SonicAirPollution/BrainVave-FM) is a modular soundscape and stereo binaural beat engine designed to complement existing M-VAVE FM-1 firmwares. It adds evolving ambient textures, harmonic interaction and extensive parameter automation, while allowing each host's native musical engine to retain its identity.
 
 **BrainVave FM & Co.** is the integration series. BrainVave began as the standalone Braintrain/Twinwave app on [fm1-base](https://github.com/charlesvestal/fm1-base), built on [felucca-bsp](https://github.com/hugelton/felucca-bsp). Felucca 1.8.6 is its first host integration: four native tracks plus the BrainVave stereo beat, ocean noise and physically inspired rain soundscape layer. Other host integrations are a future goal, not currently available.
 
-> **v1.3 release candidate:** the native firmware compiled and the host regression/renderer tests passed. A clean local source rebuild reproduced the exact 1.3 candidate byte for byte. BrainVave 1.0 was confirmed on physical hardware. Installation, USB update and recovery checks on this exact v1.3 package are still pending. Do not distribute or submit as a tested stable firmware yet.
+> **v1.3 public pre-release:** the native firmware compiled and the host regression/renderer tests passed. A clean local source rebuild reproduced the exact 1.3 candidate byte for byte. The developer confirmed that the latest flashed 1.3 operates correctly on a real FM-1 on 27 December 2026. Save persistence, normal outbound USB updater and controlled recovery tests have not been confirmed. Use for evaluation only, back up your data, and do not list as a tested stable firmware on the Hub until the release checklist is complete.
 >
 > BrainVave is an audio instrument, not a medical device or treatment. The celestial and EEG-band presets are sound-design references, not claims about brain activity or therapeutic outcomes.
 
@@ -40,7 +40,7 @@ See the complete [user guide](RESONANCE.md), [ambient preset catalogue](Ambient-
 ## Installation and recovery
 The release candidate is named BrainVave-FM-1.3.fwsc; identity FM-1_944. Check the SHA-256 in the release assets and back up your current firmware and projects before installing. Use a known compatible FM-1 flasher with a USB data cable and adequate power. Do not interrupt a normal flash. Start from official V15 or the known-compatible firmware path and follow the [Firmware Hub rescue information](https://thefirmwarehub.com/kb/) if a device fails to update. With BrainVave, the original recovery pathway (OCT−/OCT+ held 5 seconds) is retained; if normal startup fails, consult the official recovery procedures. On newer flash revisions the source accepts both known JEDEC IDs for settings, but testing on both hardware revisions remains to be done.
 
-Native Felucca storage formats are retained; BrainVave has its own automation storage. Cross-firmware projects and saved content are not guaranteed compatible. Keep a separate backup for each firmware.
+Native Felucca storage formats are retained in the source; BrainVave has its own automation storage. These paths passed host simulation, but the developer has not implemented/confirmed save functionality in the tested workflow. Do not rely on saving in this pre-release. Cross-firmware projects and saved content are not guaranteed compatible. Keep a separate backup for each firmware.
 
 ## Development and credits
 [Building](BUILDING.md) • [Verification](docs/verification.md) • [Reproducible build](docs/release-rebuild-verification.md) • [Hardware release gate](docs/hardware-checklist.md) • [Changes](CHANGELOG.md)

@@ -1,7 +1,7 @@
 {
-  "displayname": "BrainVave FM & Co.",
+  "displayname": "BrainVave FM & Co. - Felucca",
   "author": "SonicAirPollution",
-  "what": "A modular stereo beat and ambient soundscape engine for the FM-1. Felucca is the first host integration: ocean noise, physical rain and wind, 29 automation lanes, harmonic interaction, and animated brainwave graphics.",
+  "what": "The first BrainVave FM & Co. host integration: Felucca four-track synthesis complemented by stereo beat oscillators, ocean noise, physical rain and wind, 29 automation lanes, harmonic interaction and animated brainwave graphics.",
   "kinds": [
     "synth"
   ],
