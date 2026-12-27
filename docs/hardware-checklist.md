@@ -17,3 +17,6 @@ Developer reported the exact latest flashed 1.3 working on 27 December 2026. No 
 
 ## Outbound update observation (27 December 2026)
 **Direct Shrub installer recognition failed** while running BrainVave FM & Co. 1.3. The developer recommends reverting to stock V15 before installing other firmware. This is an observed compatibility issue, not a passed outbound update test. Do not submit to the Hub as qualified. Follow https://thefirmwarehub.com/tools/rescue/ with a verified backup and confirm V15 recognition first.
+
+## Hub identity check (27 December 2026)
+FM-1_944 is inside Bytemania’s reserved identity range, even though no exact match was found in the public catalog. Do not list v1.3. FM-1_96010400 was checked as available in the live checker for the new 1.4 candidate; reverify at actual submission. All hardware gates repeat for the replacement binary.
